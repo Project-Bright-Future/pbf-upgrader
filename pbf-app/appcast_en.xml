@@ -4,15 +4,7 @@
         <item>
             <title>New Version Update!</title>
             <description>We've fixed some issues. Thanks for your valuable feedback and support!</description>
-            <enclosure url="https://onelink.to/zqfayt" sparkle:version="2.10.41" sparkle:os="ios" />
-            <sparkle:tags>
-                <sparkle:criticalUpdate />
-            </sparkle:tags>
-        </item>
-        <item>
-            <title>New Version Update!</title>
-            <description>We've fixed some issues. Thanks for your valuable feedback and support!</description>
-            <enclosure url="https://onelink.to/zqfayt" sparkle:version="2.10.38" />
+            <enclosure url="https://onelink.to/zqfayt" sparkle:version="2.10.41" />
             <sparkle:tags>
                 <sparkle:criticalUpdate />
             </sparkle:tags>
